@@ -1,0 +1,53 @@
+Welcome to the com.castsoftware.com.uc.security.custom.rules wiki!
+# Introduction
+This extension brings custom Quality Rule for JEE security assessments.
+
+# Content
+InstallScripts : metric tree, SQL proc for custom rules.
+Doc : implementation documentation
+
+# CAST AIP compatibility
+
+All AIP versions AIP 7.3.4 to 8.2.x are supported
+
+# Supported DBMS servers
+
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
+
+# Installation instructions
+Normal process apply : deploy to Extensions folder, and Manage Extension.
+Select **Custom rules for JEE Security assessments**, with appropriate version.
+
+# Operation instructions
+Proceed with a normal JEE analysis.
+Java methods with violations will have a number of properties that can be checked in Enlighten (F12).
+
+# What results can you expect?
+
+## Additional rules related to security
+
+TO BE CHECKED :
+All custom rules are grouped into a custom Technical Criteria, **Secure Coding - 3rd party analyzers**, contributing to **Security** Health Factor.
+
+# Limitations & evolutions
+
+## Limitations
+
+Potential limitation in violation detection are described in the corresponding implementation documents.
+
+## Evolution - bookmarks
+
+Replacing the MAv2 regexp by an SDK extension, at application level, will help:
+- better control the violation
+- set bookmarks on the offending line of code, so that the Dashboard user can locate the violation.
+
+## Evolution - addition of other technologies
+
+Other languages like C# and VB.NET could benefit from these quality rules.
+A specific adaptation must be made however, including a proper study.
+For CWE-611, see OWASP [XXE Prevention Cheat Sheet](https://www.owasp.org/index.php/XML_External_Entity_(XXE)_Prevention_Cheat_Sheet#.NET)
+
