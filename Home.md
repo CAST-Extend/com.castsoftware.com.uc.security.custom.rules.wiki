@@ -3,8 +3,11 @@ Welcome to the com.castsoftware.com.uc.security.custom.rules wiki!
 This extension brings custom Quality Rule for JEE security assessments.
 
 # Content
-InstallScripts : metric tree, SQL proc for custom rules.             
-Doc : implementation documentation
+
+* **0-documentation** : implementation documentation
+* **Configuration** : MAv2 metrics
+* **InstallScripts** : metric tree, SQL proc for custom rules.             
+
 
 # CAST AIP compatibility
 
