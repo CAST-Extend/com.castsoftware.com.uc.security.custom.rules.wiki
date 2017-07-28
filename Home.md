@@ -30,8 +30,15 @@ Java methods with violations will have a number of properties that can be checke
 
 ## Additional rules related to security
 
-TO BE CHECKED :
-All custom rules are grouped into a custom Technical Criteria, **Secure Coding - 3rd party analyzers**, contributing to **Security** Health Factor.
+All 4 custom rules are contributing to Technical Criteria, **Secure Coding - API abuses**.
+
+| Quality rule name       | Weight | Critical |
+| ------------------------|:------:|:--------:|
+| Avoid Improper Restriction of XML External Entity Reference  (XXE) vulnerabilities (CWE-611)| 9| Yes |
+| Avoid Use of Hard-coded Credentials (CWE-798)| 9| Yes |
+| Avoid Use of Socket, ClassLoader or Thread Classes (CWE-246, CWE-578, CWE-362)| 9| Yes |
+| Avoid Use of Weak Encryption Algorithms (CWE-326)| 9| Yes |
+
 
 # Limitations & evolutions
 
