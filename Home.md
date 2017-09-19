@@ -47,7 +47,8 @@ All 4 custom rules are contributing to Technical Criteria, **Secure Coding - API
 
 ## Limitations
 
-Potential limitation in violation detection are described in the corresponding implementation documents.
+Potential limitation in violation detection are described in the corresponding implementation documents.   
+Avoid Use of Hard-coded Credentials (CWE-798) has a specific implementation, that maybe likely trigger lot of False+ and False- in the results, because search for UserID is defined with specific customer guidelines (more or less: [A-Za-z][A-Za-z0-9][0-9]{5}).
 
 ## Evolution - bookmarks
 
@@ -58,6 +59,6 @@ Replacing the MAv2 regexp by an SDK extension, at application level, will help:
 ## Evolution - addition of other technologies
 
 Other languages like C# and VB.NET could benefit from these quality rules.
-A specific adaptation must be made however, including a proper study.
+A specific adaptation must be made however, including a proper study.   
 For CWE-611, see OWASP [XXE Prevention Cheat Sheet](https://www.owasp.org/index.php/XML_External_Entity_(XXE)_Prevention_Cheat_Sheet#.NET)
 
