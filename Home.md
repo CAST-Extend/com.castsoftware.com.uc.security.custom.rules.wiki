@@ -66,3 +66,12 @@ Other languages like C# and VB.NET could benefit from these quality rules.
 A specific adaptation must be made however, including a proper study.   
 For CWE-611, see OWASP [XXE Prevention Cheat Sheet](https://www.owasp.org/index.php/XML_External_Entity_(XXE)_Prevention_Cheat_Sheet#.NET)
 
+# Versions
+
+## Version 2.1.0 Release Notes
+* Initial package, based on MAv2 metrics.
+* removed, due to issue in .pck file (leading to a problem in Servman - Incorrect module configuration: File **/common/diag/set_local.sql does not exist)
+
+## Version 2.1.1 Release Notes
+* Fixed above issue in .pck file
+
