@@ -4,7 +4,7 @@ Welcome to the com.castsoftware.com.uc.security.custom.rules wiki!
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
-This extension brings custom Quality Rule for JEE security assessments.
+This extension brings custom Quality Rules for JEE security assessments.
 
 # Content
 
@@ -15,7 +15,14 @@ This extension brings custom Quality Rule for JEE security assessments.
 
 # CAST AIP compatibility
 
-All AIP versions AIP 7.3.4 to 8.2.x are supported
+All AIP versions AIP 7.3.4 to 8.2.x are supported.
+Since AIP 8.3.x, the extension still work, but 2 quality rules have been included (using Dataflow technology or AST) in the standard JEE quality model. The later will bring more accurate results than the custom quality rules.
+
+| Rule CWE reference   | available in AIP as standard | Comment |
+| ---------------------|:----------------------------:|:------- |
+| CWE-798 hardcoded credential | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (since 8.3.0/JEE 1.0.0) | Using Dataflow |
+| CWE-326 Inadequate Encryption Strength | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (since JEE 1.0.4)       | Using AST  |
+
 
 # Supported DBMS servers
 
