@@ -19,10 +19,11 @@ All AIP versions **AIP 7.3.4 to 8.2.x** are supported.
 Since **AIP 8.3.x**, the extension still work, but 2 quality rules have been included (using Dataflow technology or AST) in the standard JEE quality model. The later will bring more accurate results than the custom quality rules.    
 Use the custom extension for the 2 remaining rules, and rely on the standard rules when exist.
 
-| Rule CWE reference   | available in AIP as standard | Comment |
+| Rule CWE reference   | available in AIP as Product| Comment |
 | ---------------------|------------------------------|:------- |
 | CWE-798 hardcoded credential | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (since 8.3.0/JEE 1.0.0) | Using Dataflow |
-| CWE-326 Inadequate Encryption Strength | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (since JEE 1.0.4)       | Using AST  |
+| CWE-326 Inadequate Encryption Strength | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (since JEE 1.0.4)       | Avoid using weak encryption algorithm as DES and triple DES  |
+| CWE-326 Inadequate Encryption Strength | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (since JEE Technology Rules 1.0.0-alpha1)       | Avoid using risky cryptographic hash (JEE)  |
 
 
 # Supported DBMS servers
