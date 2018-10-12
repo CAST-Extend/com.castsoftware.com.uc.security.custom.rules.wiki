@@ -76,6 +76,9 @@ Other languages like C# and VB.NET could benefit from these quality rules.
 A specific adaptation must be made however, including a proper study.   
 For CWE-611, see OWASP [XXE Prevention Cheat Sheet](https://www.owasp.org/index.php/XML_External_Entity_(XXE)_Prevention_Cheat_Sheet#.NET)
 
+Some of these evolutions are available in sibling extension **com.castsoftware.uc.cwe/1.0.1**.     
+However, the later is packaged with detail procedures for Oracle only (need some work to migrate to pl/pgSQL).     
+
 # Versions
 
 ## Version 2.1.0 Release Notes
@@ -84,4 +87,9 @@ For CWE-611, see OWASP [XXE Prevention Cheat Sheet](https://www.owasp.org/index.
 
 ## Version 2.1.1 Release Notes
 * Fixed above issue in .pck file
+
+## Version 2.2.0 Release Notes
+* Rename SQL procedure for detail procedure, to align with metric tree. This will fix QR CWE-611.     
+* Move to Master Files instead for Excel workbook !!!XLS2XML_MetricTree_SecurityCustomDiag.xls
+* Rename rule **Avoid Use of Hard-coded Credentials (CWE-798)** to better cope with inner behavior.     
 
