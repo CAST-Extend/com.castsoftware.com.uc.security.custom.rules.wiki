@@ -90,6 +90,10 @@ However, the later is packaged with detail procedures for Oracle only (need some
 
 ## Version 2.2.0 Release Notes
 * Rename SQL procedure for detail procedure, to align with metric tree. This will fix QR CWE-611.     
-* Move to Master Files instead for Excel workbook !!!XLS2XML_MetricTree_SecurityCustomDiag.xls
-* Rename rule **Avoid Use of Hard-coded Credentials (CWE-798)** to better cope with inner behavior.     
+* Move to Master Files instead of Excel workbook !!!XLS2XML_MetricTree_SecurityCustomDiag.xls
 
+## Version 2.2.1 Release Notes
+* Add **Languages** subfolder for MAv2 config file. This will fix all QRs when metrics are not computed.    
+
+Upside:     
+* Rename rule **Avoid Use of Hard-coded Credentials (CWE-798)** to better cope with inner behavior.     
