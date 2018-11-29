@@ -24,7 +24,7 @@ Use the custom extension for the 2 remaining rules, and rely on the standard rul
 | CWE-798 hardcoded credential | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (since 8.3.0/JEE 1.0.0) | Using Dataflow |
 | CWE-326 Inadequate Encryption Strength | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (since JEE 1.0.4)       | Avoid using weak encryption algorithm as DES and triple DES  |
 | CWE-326 Inadequate Encryption Strength | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (since JEE Technology Rules 1.0.0-alpha1)       | Avoid using risky cryptographic hash (JEE)  |
-| Avoid Improper Restriction of XML External Entity Reference (XXE) vulnerabilities (CWE-611) | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (planned soon)       | TOBE  |
+| Avoid Improper Restriction of XML External Entity Reference (XXE) vulnerabilities (CWE-611) | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) (since JEE Technology Rules 1.1.0-alpha1)       | 4 rules |
 
 
 # Supported DBMS servers
